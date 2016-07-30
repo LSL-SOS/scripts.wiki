@@ -1,0 +1,1 @@
+LSL-SOS is run by a curious non-scripter with no talents. I am asking for your time and skills. You have been warned ... ;-)
