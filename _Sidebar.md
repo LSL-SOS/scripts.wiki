@@ -1,3 +1,3 @@
 Testing sidebar
-* item 1
-* item 2
+* [Item 1 link](https://www.google.com)
+* [Item 2 link](http://www.duckduckgo.com)
