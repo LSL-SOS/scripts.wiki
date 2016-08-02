@@ -6,7 +6,7 @@ Can you provide help to a beginner who does not have a clue how it all works? Ca
 
 YES? Then you are on the right place you are very welcome here and your code contributed is very appreciated. Thank you for any help provided!
 
-# TOS, Copyrights, your code here, your code usage by the others
+# TOS, copyright, your code here, your code usage by the others
 
 Lets keep it simple - you can add the code only if you have full rights to do so under the following terms:
 
