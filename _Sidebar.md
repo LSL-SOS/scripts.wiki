@@ -1,3 +1,3 @@
 Testing sidebar
-+item
-+item2
+* item 1
+* item 2
